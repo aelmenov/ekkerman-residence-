@@ -60,6 +60,48 @@ reduceMotion.addEventListener('change', updateMode);
 root.classList.add('js');
 updateMode();
 
+if (window.Splide) {
+  const slideSpeed = () => reduceMotion.matches ? 0 : 400;
+  const language = {
+    prev: 'Предыдущая фотография',
+    next: 'Следующая фотография',
+    first: 'Первая фотография',
+    last: 'Последняя фотография',
+    slideX: 'Перейти к фотографии %s',
+    carousel: 'Галерея',
+    slide: 'Фотография',
+    slideLabel: '%s из %s',
+  };
+  const photos = new Splide('#gallery-carousel', {
+    rewind: true,
+    flickMaxPages: 0.5,
+    speed: slideSpeed(),
+    pagination: false,
+    keyboard: 'focused',
+    i18n: language,
+  });
+  const thumbnails = new Splide('#gallery-thumbs', {
+    isNavigation: true,
+    speed: slideSpeed(),
+    fixedWidth: 88,
+    fixedHeight: 56,
+    gap: 8,
+    focus: 'center',
+    pagination: false,
+    arrows: false,
+    keyboard: 'focused',
+    i18n: language,
+    breakpoints: { 720: { fixedWidth: 64, fixedHeight: 44, gap: 5 } },
+  });
+  photos.sync(thumbnails);
+  photos.mount();
+  thumbnails.mount();
+  reduceMotion.addEventListener('change', () => {
+    photos.options = { speed: slideSpeed() };
+    thumbnails.options = { speed: slideSpeed() };
+  });
+}
+
 const viewer = document.querySelector('#viewer');
 const enlarged = viewer.querySelector('img');
 document.querySelectorAll('#gallery figure a').forEach(link => {

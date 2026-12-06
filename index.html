@@ -8,7 +8,9 @@
   <meta name="description" content="Снимите Ekkerman Inn для отдыха в лесу Ленинградской области. Деревянная терраса, гриль и гостиная с видом на ели. Узнайте свободные даты и стоимость в Telegram.">
   <title>Ekkerman Inn — аренда дома в лесу Ленинградской области</title>
   <link rel="icon" href="assets/ekkerman-inn-favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="assets/splide/splide-core-4.1.4.min.css">
   <link rel="stylesheet" href="style.css">
+  <script defer src="assets/splide/splide-4.1.4.min.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -51,22 +53,86 @@
   </section>
   <section class="gallery content" id="gallery" aria-labelledby="gallery-title">
     <div class="gallery-head"><h2 id="gallery-title">Внутри <em>и рядом.</em></h2><p class="eyebrow">Фотогалерея</p></div>
-    <div class="winter-photos">
-      <figure class="panorama"><a href="assets/winter-gallery/winter-facade.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/winter-facade-preview.webp" width="880" height="495" alt="Деревянная терраса и окна под скатом крыши в лучах низкого солнца"></a><figcaption>Дом в зимнем свете</figcaption></figure>
-      <figure><a href="assets/winter-gallery/living-day.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/living-day-preview.webp" width="600" height="338" alt="Дневной свет на диване и деревянном полу гостиной, за окнами заснеженный лес"></a><figcaption>Гостиная днём</figcaption></figure>
-      <figure><a href="assets/winter-gallery/living-night.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/living-night-preview.webp" width="600" height="338" alt="Гостиная с зажжёнными светильниками и белыми шторами у окон"></a><figcaption>Та же гостиная вечером</figcaption></figure>
-      <figure class="vertical"><a href="assets/winter-gallery/breakfast-window.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/breakfast-window-preview.webp" width="518" height="920" alt="Две чашки и букет на накрытом столе перед окном с видом на террасу"></a><figcaption>Стол у окна</figcaption></figure>
-      <figure class="vertical"><a href="assets/winter-gallery/sunny-porch.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/sunny-porch-preview.webp" width="517" height="920" alt="Деревянные ступени и тёмные двери под заснеженной крышей"></a><figcaption>Солнечное крыльцо</figcaption></figure>
-      <figure class="vertical"><a href="assets/winter-gallery/spruce-yard.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/spruce-yard-preview.webp" width="517" height="920" alt="Участок под снегом между деревянными постройками и высокими елями"></a><figcaption>Ели во дворе</figcaption></figure>
-      <figure><a href="assets/winter-gallery/side-view.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/side-view-preview.webp" width="600" height="338" alt="Боковой фасад за заснеженными деревьями"></a><figcaption>Со стороны двора</figcaption></figure>
-      <figure><a href="assets/winter-gallery/forest-view.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/forest-view-preview.webp" width="600" height="338" alt="Дом в просвете между стволами за сугробами"></a><figcaption>Вид из глубины леса</figcaption></figure>
-      <figure><a href="assets/winter-gallery/front-steps.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/front-steps-preview.webp" width="600" height="450" alt="Серый деревянный фасад с крыльцом в окружении берёз и елей"></a><figcaption>Вход в дом</figcaption></figure>
-      <figure><a href="assets/winter-gallery/bird-feeder.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/bird-feeder-preview.webp" width="600" height="450" alt="Синица в деревянной кормушке со снежной шапкой на крыше"></a><figcaption>У кормушки</figcaption></figure>
+    <div class="splide gallery-carousel" id="gallery-carousel" aria-label="Фотографии дома и участка" tabindex="0">
+      <div class="splide__track">
+        <ul class="splide__list">
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/winter-facade.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/winter-facade.webp" srcset="assets/winter-gallery/winter-facade-preview.webp 880w, assets/winter-gallery/winter-facade.webp 1536w" sizes="(max-width: 720px) 90vw, 88vw" width="1536" height="864" alt="Деревянная терраса и окна под скатом крыши в лучах низкого солнца"></a>
+            <figcaption>Дом в зимнем свете</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/living-day.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/living-day.webp" srcset="assets/winter-gallery/living-day-preview.webp 600w, assets/winter-gallery/living-day.webp 1536w" sizes="(max-width: 720px) 90vw, 88vw" width="1536" height="864" alt="Дневной свет на диване и деревянном полу гостиной, за окнами заснеженный лес"></a>
+            <figcaption>Гостиная днём</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/living-night.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/living-night.webp" srcset="assets/winter-gallery/living-night-preview.webp 600w, assets/winter-gallery/living-night.webp 1536w" sizes="(max-width: 720px) 90vw, 88vw" width="1536" height="864" alt="Гостиная с зажжёнными светильниками и белыми шторами у окон"></a>
+            <figcaption>Та же гостиная вечером</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/breakfast-window.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/breakfast-window.webp" srcset="assets/winter-gallery/breakfast-window-preview.webp 518w, assets/winter-gallery/breakfast-window.webp 865w" sizes="(max-width: 720px) 90vw, 88vw" width="865" height="1536" alt="Две чашки и букет на накрытом столе перед окном с видом на террасу"></a>
+            <figcaption>Стол у окна</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/sunny-porch.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/sunny-porch.webp" srcset="assets/winter-gallery/sunny-porch-preview.webp 517w, assets/winter-gallery/sunny-porch.webp 864w" sizes="(max-width: 720px) 90vw, 88vw" width="864" height="1536" alt="Деревянные ступени и тёмные двери под заснеженной крышей"></a>
+            <figcaption>Солнечное крыльцо</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/spruce-yard.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/spruce-yard.webp" srcset="assets/winter-gallery/spruce-yard-preview.webp 517w, assets/winter-gallery/spruce-yard.webp 864w" sizes="(max-width: 720px) 90vw, 88vw" width="864" height="1536" alt="Участок под снегом между деревянными постройками и высокими елями"></a>
+            <figcaption>Ели во дворе</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/side-view.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/side-view.webp" srcset="assets/winter-gallery/side-view-preview.webp 600w, assets/winter-gallery/side-view.webp 1536w" sizes="(max-width: 720px) 90vw, 88vw" width="1536" height="864" alt="Боковой фасад за заснеженными деревьями"></a>
+            <figcaption>Со стороны двора</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/forest-view.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/forest-view.webp" srcset="assets/winter-gallery/forest-view-preview.webp 600w, assets/winter-gallery/forest-view.webp 1536w" sizes="(max-width: 720px) 90vw, 88vw" width="1536" height="864" alt="Дом в просвете между стволами за сугробами"></a>
+            <figcaption>Вид из глубины леса</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/front-steps.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/front-steps.webp" srcset="assets/winter-gallery/front-steps-preview.webp 600w, assets/winter-gallery/front-steps.webp 1448w" sizes="(max-width: 720px) 90vw, 88vw" width="1448" height="1086" alt="Серый деревянный фасад с крыльцом в окружении берёз и елей"></a>
+            <figcaption>Вход в дом</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/winter-gallery/bird-feeder.webp"><img loading="lazy" decoding="async" src="assets/winter-gallery/bird-feeder.webp" srcset="assets/winter-gallery/bird-feeder-preview.webp 600w, assets/winter-gallery/bird-feeder.webp 1448w" sizes="(max-width: 720px) 90vw, 88vw" width="1448" height="1086" alt="Синица в деревянной кормушке со снежной шапкой на крыше"></a>
+            <figcaption>У кормушки</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/terrace-wide.webp"><img loading="lazy" decoding="async" src="assets/terrace-wide.webp" srcset="assets/terrace-small.webp 760w, assets/terrace-wide.webp 1086w" sizes="(max-width: 720px) 90vw, 88vw" width="1086" height="1448" alt="Гриль рядом с деревянной террасой в сумерках"></a>
+            <figcaption>Вечер у гриля</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/kitchen-wide.webp"><img loading="lazy" decoding="async" src="assets/kitchen-wide.webp" width="1448" height="1086" alt="Кухня с деревянными стенами и подсветкой столешницы"></a>
+            <figcaption>Домашняя кухня</figcaption>
+          </figure></li>
+          <li class="splide__slide"><figure>
+            <a href="assets/windows-wide.webp"><img loading="lazy" decoding="async" src="assets/windows-wide.webp" srcset="assets/windows-small.webp 760w, assets/windows-wide.webp 1086w" sizes="(max-width: 720px) 90vw, 88vw" width="1086" height="1448" alt="Подвесные лампы и гирлянда на окнах под скатом крыши"></a>
+            <figcaption>Свет под самой крышей</figcaption>
+          </figure></li>
+        </ul>
+      </div>
+      <div class="splide__arrows gallery-arrows">
+          <button type="button" class="splide__arrow splide__arrow--prev" aria-label="Предыдущая фотография"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
+          <button type="button" class="splide__arrow splide__arrow--next" aria-label="Следующая фотография"><svg width="20" height="20" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button>
+      </div>
     </div>
-    <div class="plates">
-      <figure><a href="assets/terrace-wide.webp"><img loading="lazy" src="assets/terrace-small.webp" width="760" height="1013" alt="Гриль рядом с деревянной террасой в сумерках"></a><figcaption>Вечер у гриля</figcaption></figure>
-      <figure><a href="assets/kitchen-wide.webp"><img loading="lazy" src="assets/kitchen-wide.webp" width="1448" height="1086" alt="Кухня с деревянными стенами и подсветкой столешницы"></a><figcaption>Домашняя кухня</figcaption></figure>
-      <figure><a href="assets/windows-wide.webp"><img loading="lazy" src="assets/windows-small.webp" width="760" height="1013" alt="Подвесные лампы и гирлянда на окнах под скатом крыши"></a><figcaption>Свет под самой крышей</figcaption></figure>
+    <div class="splide gallery-thumbs" id="gallery-thumbs" aria-label="Выбор фотографии">
+      <div class="splide__track">
+        <ul class="splide__list">
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/winter-facade.webp" width="176" height="112" alt="Дом в зимнем свете"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/living-day.webp" width="176" height="112" alt="Гостиная днём"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/living-night.webp" width="176" height="112" alt="Та же гостиная вечером"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/breakfast-window.webp" width="176" height="112" alt="Стол у окна"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/sunny-porch.webp" width="176" height="112" alt="Солнечное крыльцо"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/spruce-yard.webp" width="176" height="112" alt="Ели во дворе"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/side-view.webp" width="176" height="112" alt="Со стороны двора"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/forest-view.webp" width="176" height="112" alt="Вид из глубины леса"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/front-steps.webp" width="176" height="112" alt="Вход в дом"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/bird-feeder.webp" width="176" height="112" alt="У кормушки"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/terrace-wide.webp" width="176" height="112" alt="Вечер у гриля"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/kitchen-wide.webp" width="176" height="112" alt="Домашняя кухня"></li>
+          <li class="splide__slide"><img loading="lazy" src="assets/thumbs/windows-wide.webp" width="176" height="112" alt="Свет под самой крышей"></li>
+        </ul>
+      </div>
     </div>
   </section>
   <section class="location content" id="location" aria-labelledby="location-title">
