@@ -28,3 +28,18 @@
   .winter-photos .vertical { grid-column: span 1; }
   .winter-photos .vertical:has(+ figure:not(.vertical)) { grid-column: 1 / -1; max-width: 76%; justify-self: center; }
 }
+
+.location {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 100px);
+  background: #15212b;
+}
+.location h2 { margin: 22px 0; }
+.location-copy > p:not(.eyebrow) { color: var(--muted); line-height: 1.6; max-width: 38ch; margin-bottom: 20px; }
+.location-map { display: block; width: 100%; height: clamp(300px, 32vw, 500px); border: 1px solid var(--line); background: var(--navy); }
+@media (max-width: 720px) {
+  .location { grid-template-columns: minmax(0, 1fr); }
+  footer { flex-wrap: wrap; gap: 16px; }
+}
