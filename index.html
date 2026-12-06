@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <meta name="theme-color" content="#101a24">
+  <meta name="description" content="Ekkerman Residence — дом в лесу с деревянной террасой и окнами до самой крыши. Загляните внутрь и договоритесь о личном просмотре.">
+  <title>Ekkerman Residence — дом в лесу на продажу</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#house">Перейти к описанию дома</a>
+<header class="header">
+  <a class="brand" href="#top" aria-label="Ekkerman Residence, начало"><img src="assets/mark.svg" width="36" height="36" alt=""><span>Ekkerman <i>Residence</i></span></a>
+  <nav aria-label="Навигация"><a href="#house">О доме</a><a href="#gallery">Галерея</a></nav>
+  <a class="nav-cta" href="https://t.me/pablo_zuritta">Запись на просмотр <span aria-hidden="true">↗</span></a>
+</header>
+<main id="top">
+  <section class="journey" aria-label="Фотопрогулка по дому">
+    <div class="stage">
+      <div class="scenes" aria-hidden="true">
+        <img class="scene active" src="assets/winter-wide.webp" srcset="assets/winter-small.webp 760w, assets/winter-wide.webp 1447w" sizes="100vw" fetchpriority="high" alt="">
+        <img class="scene" src="assets/forest-wide.webp" srcset="assets/forest-small.webp 760w, assets/forest-wide.webp 1086w" sizes="100vw" alt="">
+        <img class="scene" src="assets/windows-wide.webp" srcset="assets/windows-small.webp 760w, assets/windows-wide.webp 1086w" sizes="100vw" alt="">
+      </div>
+      <div class="veil"></div>
+      <div class="hero-copy">
+        <p class="eyebrow sale">Загородный дом на продажу</p>
+        <h1>Ekkerman<br><em>Residence</em></h1>
+        <p class="intro">Дом в лесу. Терраса под ветвями.<br>И тёплый свет в окнах.</p>
+        <a class="hero-cta" href="https://t.me/pablo_zuritta">Записаться на просмотр <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-foot">
+        <a class="walk" href="#house"><span aria-hidden="true">↓</span> <b>Исследовать дом</b></a>
+        <div class="shot" aria-label="Текущий кадр"><span id="counter">01</span><span class="meter"><i></i></span><span>03</span><strong id="caption">Вечер в лесу</strong></div>
+        <div class="steps" aria-label="Управление фотопрогулкой"><button id="prev" aria-label="Предыдущий кадр">←</button><button id="next" aria-label="Следующий кадр">→</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="house content" id="house" aria-labelledby="house-title">
+    <div class="house-copy">
+      <p class="eyebrow">О доме</p>
+      <h2 id="house-title">Лес заходит<br><em>в окна.</em></h2>
+      <p>С террасы видны стволы деревьев, из комнаты — их кроны. Остекление поднимается под самый скат крыши, и даже за закрытой дверью лес остаётся рядом.</p>
+      <p>Вечером здесь готовят ужин на кухне, выходят к грилю и задерживаются на крыльце. Особенно красиво, когда идёт первый снег.</p>
+    </div>
+    <figure class="portrait"><img loading="lazy" src="assets/forest-wide.webp" srcset="assets/forest-small.webp 760w, assets/forest-wide.webp 1086w" sizes="(max-width: 720px) 90vw, 42vw" width="1086" height="1448" alt="Деревянный дом и освещённая терраса среди деревьев в синий час"><figcaption>Фасад со стороны леса</figcaption></figure>
+  </section>
+  <section class="gallery content" id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-head"><h2 id="gallery-title">Внутри <em>и рядом.</em></h2><p class="eyebrow">Фотогалерея</p></div>
+    <div class="plates">
+      <figure><a href="assets/terrace-wide.webp"><img loading="lazy" src="assets/terrace-small.webp" width="760" height="1013" alt="Гриль рядом с деревянной террасой в сумерках"></a><figcaption>Вечер у гриля</figcaption></figure>
+      <figure><a href="assets/kitchen-wide.webp"><img loading="lazy" src="assets/kitchen-wide.webp" width="1448" height="1086" alt="Кухня с деревянными стенами и подсветкой столешницы"></a><figcaption>Домашняя кухня</figcaption></figure>
+      <figure><a href="assets/windows-wide.webp"><img loading="lazy" src="assets/windows-small.webp" width="760" height="1013" alt="Подвесные лампы и гирлянда на окнах под скатом крыши"></a><figcaption>Свет под самой крышей</figcaption></figure>
+    </div>
+  </section>
+  <section class="visit content" id="visit">
+    <div><p class="eyebrow">Личный просмотр</p><h2>Приезжайте<br><em>к вечеру.</em></h2></div>
+    <div class="invite"><p>Пройдитесь между деревьями, поднимитесь на террасу и посмотрите, каким становится дом, когда загораются окна.</p><a class="hero-cta" href="https://t.me/pablo_zuritta">Выбрать время в Telegram <span aria-hidden="true">↗</span></a></div>
+  </section>
+</main>
+<footer><span>Ekkerman Residence</span><a href="#top">В начало ↑</a></footer>
+<dialog id="viewer" aria-label="Фотография крупным планом"><button class="close" aria-label="Закрыть фотографию">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+</body></html>
