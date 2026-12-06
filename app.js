@@ -62,7 +62,7 @@ updateMode();
 
 const viewer = document.querySelector('#viewer');
 const enlarged = viewer.querySelector('img');
-document.querySelectorAll('.plates a').forEach(link => {
+document.querySelectorAll('#gallery figure a').forEach(link => {
   link.addEventListener('click', event => {
     if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
