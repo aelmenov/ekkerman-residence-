@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-labelledby="name">
+  <title id="name">Ekkerman Inn</title>
+  <path fill="#edc783" fill-rule="evenodd" d="
+    M20 4 33 21H25L37 36H25L31 44 61 18 119 70H101L88 58V91H102V99H10V91H14V70H0L15 55V52H1L15 36H3L15 21H7Z
+    M25 64V91H42V49Z
+    M53 42V51H77V49L61 34Z
+    M54 57V89H76V57Z"/>
+</svg>
